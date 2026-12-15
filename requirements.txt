@@ -1,0 +1,12 @@
+tensorflow>=2.16
+streamlit>=1.30
+numpy
+pandas
+pillow
+scikit-learn
+scikit-image
+matplotlib
+joblib
+psutil
+python-dotenv>=1.0
+requests>=2.31
