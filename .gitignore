@@ -40,8 +40,6 @@ ENV/
 .env
 
 # Model files (trained locally, large)
-models/*.keras
-models/checkpoints/
 *.h5
 *.pb
 
